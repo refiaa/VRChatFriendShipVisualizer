@@ -1,6 +1,6 @@
 {
   "name": "vrchatfriendshipvisualizer",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "VRChat friendship network visualization tool",
   "main": "dist/electron/main.js",
   "scripts": {
@@ -76,8 +76,6 @@
       "LICENSE"
     ],
     "win": {
-      "certificateFile": null,
-      "certificateSubjectName": null,
       "signAndEditExecutable": false
     },
     "nsis": {
